@@ -1,5 +1,6 @@
 # =============================================================================
 #  medsemiotics — fuente única del podcast
+#  GitHub Pages publica el RSS canónico en https://powersemiotics.com/podcast/feed.xml.
 # =============================================================================
 #  Este archivo es la ÚNICA fuente de verdad. `scripts/build_feed.py` lo compila
 #  a docs/feed.xml (RSS 2.0 + iTunes + Podcasting 2.0) y a docs/index.html.
