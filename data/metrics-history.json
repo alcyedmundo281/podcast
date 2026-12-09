@@ -1608,5 +1608,25 @@
       "artritis-psoriasica": 28,
       "demencias": 44
     }
+  },
+  {
+    "date": "2026-12-09",
+    "total": 210,
+    "by_episode": {
+      "faringitis-estreptococica": 6,
+      "ictericia-via-biliar": 7,
+      "aneurisma-de-aorta-abdominal": 9,
+      "derrame-pleural-exudativo": 9,
+      "mononucleosis-infecciosa": 9,
+      "sindrome-de-intestino-irritable": 9,
+      "meningitis-aguda": 10,
+      "cirrosis-hepatica": 9,
+      "hepatitis-viral-aguda": 15,
+      "esclerosis-multiple-neuromielitis-optica": 15,
+      "hipertension-arterial-esencial": 17,
+      "paralisis-supranuclear-progresiva": 23,
+      "artritis-psoriasica": 28,
+      "demencias": 44
+    }
   }
 ]
